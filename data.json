@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "type": "user",
+    "username": "bob",
+    "followers": 120,
+    "following": 80,
+    "posts": {
+      "post": [
+        {
+          "id": "p001",
+          "content": "coding",
+          "likes": 50,
+          "image": "https://teachyourkidscode.com/wp-content/uploads/2022/02/best-coding-language-for-games.jpg",
+          "comments": {
+            "comment": [
+              { "id": "c001", "text": "nice post" },
+              { "id": "c002", "text": "cool! teach me" }
+            ]
+          }
+        },
+        {
+          "id": "p002",
+          "content": "car",
+          "likes": 75,
+          "image": "https://i.abcnewsfe.com/a/f43853f3-9eaf-4048-9ae7-757332c5787e/mclaren-1-ht-gmh-240412_1712928561648_hpMain_16x9.jpg?w=992",
+          "comments": {
+            "comment": [
+              { "id": "c003", "text": "cool tell me more" },
+              { "id": "c004", "text": "wow" }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "type": "user",
+    "username": "joe the wildlife dude",
+    "followers": 2500,
+    "following": 1290,
+    "posts": {
+      "post": [
+        {
+          "id": "p003",
+          "content": "New park open!",
+          "likes": 159,
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Halleyparknovember_b.jpg/1200px-Halleyparknovember_b.jpg",
+          "comments": {
+            "comment": [
+              { "id": "c005", "text": "wow i need to go there where is it" },
+              { "id": "c006", "text": "nice i live far away sadly" }
+            ]
+          }
+        },
+        {
+          "id": "p004",
+          "content": "park cleanup",
+          "likes": 367,
+          "image": "https://cdn.shopify.com/s/files/1/2072/7697/files/park_clean_up_2e2b4855-b1f6-4672-9cb2-75df4a2178fc_1024x1024.jpg?v=1547644289",
+          "comments": {
+            "comment": [
+              { "id": "c007", "text": "i need to join that where is it" },
+              { "id": "c008", "text": "amazing" }
+            ]
+          }
+        }
+      ]
+    }
+  }
+]
